@@ -1,0 +1,13 @@
+HOW TO ADD YOUR PROFILE PICTURE
+===============================
+
+1. Choose the photo you want to show on the Home page.
+2. Rename it to:  profile.jpg
+   (profile.jpeg, profile.png or profile.webp also work)
+3. Paste it inside THIS folder ("images").
+4. Open index.html again (or refresh the page).
+
+The photo will automatically appear in the circle on the Home page.
+If no photo is found, the "FBM" placeholder circle is shown instead.
+
+Tip: a square photo (for example 500 x 500 pixels) looks best.

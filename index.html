@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Furqan Basit Mehdi">
+    <meta name="author" content="Furqan Basit Mehdi">
+    <title>Home | Furqan Basit Mehdi</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== Navigation Bar ===== -->
+    <nav class="navbar navbar-expand-lg navbar-dark site-nav fixed-top" id="siteNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Furqan<span class="brand-dot">.</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="experience.html">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="achievements.html">Achievements</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <button class="theme-toggle" id="themeToggle" title="Switch light / dark mode">
+                    <i class="bi bi-moon-stars-fill"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== Hero Section ===== -->
+    <header class="hero">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-7 order-2 order-lg-1">
+                    <div class="hero-badge"><i class="bi bi-stars"></i> Welcome to my portfolio</div>
+                    <h1 class="hero-name">Hi, I'm <span>Furqan Basit Mehdi</span></h1>
+                    <p class="hero-typed">I am a <span id="typedText">Cyber Security Enthusiast</span></p>
+                    <p class="hero-text">
+                        5th semester student and ACCA candidate who helps take down scam infrastructure,
+                        runs a TikTok Shop that has crossed $1M+ GMV, and creates content for a large online audience.
+                    </p>
+                    <div class="mb-4">
+                        <a href="experience.html" class="btn btn-gradient me-2 mb-2">View My Work <i class="bi bi-arrow-right"></i></a>
+                        <a href="contact.html" class="btn btn-outline-glass mb-2">Hire Me</a>
+                    </div>
+                    <div class="hero-social">
+                        <a href="#" title="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" title="TikTok"><i class="bi bi-tiktok"></i></a>
+                        <a href="#" title="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="mailto:mcsbali9@gmail.com" title="Email"><i class="bi bi-envelope-fill"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-5 text-center order-1 order-lg-2">
+                    <div class="profile-ring ">
+                        <!-- Shows images/profile.jpg (or .png) if it exists, otherwise the placeholder below -->
+                        <img class="profile-img d-none" src="" alt="Furqan Basit Mehdi">
+                        <div class="profile-placeholder">
+                            <i class="bi bi-person-fill"></i>
+                            <span>FBM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== Stats (numbers count up with JS) ===== -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row g-3 text-center">
+                <div class="col-6 col-lg-3">
+                    <div class="stat-box reveal">
+                        <i class="bi bi-trophy-fill c-amber"></i>
+                        <h3 class="counter text-gradient" data-target="5">0</h3>
+                        <p>Hackathons Won</p>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="stat-box reveal">
+                        <i class="bi bi-hdd-network-fill c-pink"></i>
+                        <h3 class="counter text-gradient" data-target="500" data-suffix="+">0</h3>
+                        <p>Scam Servers Taken Down</p>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="stat-box reveal">
+                        <i class="bi bi-graph-up-arrow c-green"></i>
+                        <h3 class="counter text-gradient" data-target="1" data-prefix="$" data-suffix="M+">0</h3>
+                        <p>GMV on TikTok Shop</p>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="stat-box reveal">
+                        <i class="bi bi-people-fill c-violet"></i>
+                        <h3 class="counter text-gradient" data-target="135" data-suffix="K+">0</h3>
+                        <p>Followers (3 Channels)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== What I Do ===== -->
+    <section class="section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-tag">What I Do</span>
+                <h2 class="section-title">My Areas of <span class="text-gradient">Expertise</span></h2>
+                <p class="section-sub">A mix of technology, business and creativity &ndash; here is what I spend my time on.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="box-card reveal">
+                        <div class="icon-circle bg-violet"><i class="bi bi-shield-lock-fill"></i></div>
+                        <h5>Cyber Security</h5>
+                        <p>Hackathons, penetration testing and helping take down servers used by illegal call centers.</p>
+                        <a href="experience.html" class="card-link-arrow">Learn more <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="box-card reveal">
+                        <div class="icon-circle bg-pink"><i class="bi bi-bag-heart-fill"></i></div>
+                        <h5>TikTok Shop &amp; E-Commerce</h5>
+                        <p>Co-managing the TikTok Shop of FlowerBurst, a multi-million dollar startup, with $1M+ GMV.</p>
+                        <a href="experience.html" class="card-link-arrow">Learn more <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="box-card reveal">
+                        <div class="icon-circle bg-cyan"><i class="bi bi-code-slash"></i></div>
+                        <h5>Web Development</h5>
+                        <p>Built WordPress and WooCommerce e-commerce websites for clients from 2020 to 2022.</p>
+                        <a href="experience.html" class="card-link-arrow">Learn more <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="box-card reveal">
+                        <div class="icon-circle bg-amber"><i class="bi bi-camera-reels-fill"></i></div>
+                        <h5>Content Creation</h5>
+                        <p>Running 3 social media channels on Instagram, TikTok and more &ndash; each with 45K+ followers.</p>
+                        <a href="achievements.html" class="card-link-arrow">Learn more <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Featured: FlowerBurst ===== -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="feature-banner reveal">
+                <i class="bi bi-flower1 banner-icon"></i>
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-8">
+                        <span class="feature-pill"><i class="bi bi-lightning-charge-fill"></i> Current Project</span>
+                        <h2 class="fw-bold mt-2">TikTok Shop &ndash; FlowerBurst</h2>
+                        <p class="mb-3">
+                            I currently handle the TikTok Shop of <strong>FlowerBurst</strong>, a multi-million dollar startup.
+                            The project runs as a <strong>partnership of two people</strong>, and together we have generated
+                            more than <strong>$1 million in GMV</strong>.
+                        </p>
+                        <span class="feature-pill"><i class="bi bi-people-fill"></i> 2-Person Partnership</span>
+                        <span class="feature-pill"><i class="bi bi-cash-stack"></i> $1M+ GMV</span>
+                        <span class="feature-pill"><i class="bi bi-rocket-takeoff-fill"></i> Multi-Million Startup</span>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <a href="experience.html" class="btn btn-white">See Full Experience</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Quick Highlights ===== -->
+    <section class="section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-tag">Highlights</span>
+                <h2 class="section-title">A Quick <span class="text-gradient">Snapshot</span></h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="box-card text-center reveal">
+                        <div class="icon-circle bg-green mx-auto"><i class="bi bi-mortarboard-fill"></i></div>
+                        <h5>Education</h5>
+                        <p class="mb-0">5th semester university student, also pursuing ACCA side by side.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="box-card text-center reveal">
+                        <div class="icon-circle bg-blue mx-auto"><i class="bi bi-award-fill"></i></div>
+                        <h5>Devpost Winner</h5>
+                        <p class="mb-0">Won 5 hackathons on Devpost related to hacking and cyber security.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="box-card text-center reveal">
+                        <div class="icon-circle bg-pink mx-auto"><i class="bi bi-flag-fill"></i></div>
+                        <h5>ISSB &ndash; Long Course 154</h5>
+                        <p class="mb-0">Appeared for ISSB for PMA Long Course 154 (medically boarded out).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Call To Action ===== -->
+    <section class="cta-band">
+        <div class="container reveal">
+            <h2>Let's Work Together</h2>
+            <p class="mb-4">Need help with e-commerce, TikTok Shop, security or social media? I'd love to hear from you.</p>
+            <a href="contact.html" class="btn btn-white me-2 mb-2">Get In Touch <i class="bi bi-arrow-right"></i></a>
+            <a href="https://calendly.com/" target="_blank" rel="noopener" class="btn btn-outline-glass meeting-link mb-2"><i class="bi bi-calendar-check"></i> Book a Meeting</a>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <h4>Furqan<span class="brand-dot">.</span></h4>
+                    <p>Student, cyber security enthusiast, TikTok Shop manager at FlowerBurst and content creator.
+                        Always open to new opportunities and collaborations.</p>
+                    <div class="footer-social">
+                        <a href="#" title="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" title="TikTok"><i class="bi bi-tiktok"></i></a>
+                        <a href="#" title="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="#" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="bi bi-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="bi bi-chevron-right"></i> About</a></li>
+                        <li><a href="experience.html"><i class="bi bi-chevron-right"></i> Experience</a></li>
+                        <li><a href="achievements.html"><i class="bi bi-chevron-right"></i> Achievements</a></li>
+                        <li><a href="contact.html"><i class="bi bi-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-4">
+                    <h5>Contact</h5>
+                    <ul class="footer-links">
+                        <li><i class="bi bi-envelope-fill me-2"></i><a href="mailto:mcsbali9@gmail.com">mcsbali9@gmail.com</a></li>
+                        <li><i class="bi bi-telephone-fill me-2"></i><a href="tel:+923322700912">0332 270 0912</a></li>
+                        <li><i class="bi bi-geo-alt-fill me-2"></i>Pakistan</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                &copy; <span class="year"></span> Furqan Basit Mehdi. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" title="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+    <!-- Bootstrap JS (mobile menu + accordion) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

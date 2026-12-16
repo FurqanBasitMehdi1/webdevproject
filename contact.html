@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Furqan Basit Mehdi">
+    <meta name="author" content="Furqan Basit Mehdi">
+    <title>Contact | Furqan Basit Mehdi</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== Navigation Bar ===== -->
+    <nav class="navbar navbar-expand-lg navbar-dark site-nav fixed-top" id="siteNav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Furqan<span class="brand-dot">.</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="experience.html">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="achievements.html">Achievements</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+                </ul>
+                <button class="theme-toggle" id="themeToggle" title="Switch light / dark mode">
+                    <i class="bi bi-moon-stars-fill"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== Page Header ===== -->
+    <header class="page-header">
+        <div class="container">
+            <p class="breadcrumb-lite"><a href="index.html">Home</a> <i class="bi bi-chevron-right"></i> Contact</p>
+            <h1>Contact Me</h1>
+            <p>Have a question or a project in mind? Send me a message.</p>
+        </div>
+    </header>
+
+    <!-- ===== Contact Section ===== -->
+    <section class="section">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- Contact details -->
+                <div class="col-lg-5">
+                    <div class="box-card reveal">
+                        <h4 class="fw-bold mb-2">Get In Touch</h4>
+                        <p class="mb-4">Feel free to reach out by email or phone. I usually reply within 24 hours.</p>
+
+                        <div class="contact-line">
+                            <div class="icon-circle bg-violet"><i class="bi bi-envelope-fill"></i></div>
+                            <div>
+                                <p class="contact-label">Email</p>
+                                <a href="mailto:mcsbali9@gmail.com">mcsbali9@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-line">
+                            <div class="icon-circle bg-pink"><i class="bi bi-telephone-fill"></i></div>
+                            <div>
+                                <p class="contact-label">Phone</p>
+                                <a href="tel:+923322700912">0332 270 0912</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-line">
+                            <div class="icon-circle bg-cyan"><i class="bi bi-geo-alt-fill"></i></div>
+                            <div>
+                                <p class="contact-label">Location</p>
+                                <span>Pakistan</span>
+                            </div>
+                        </div>
+
+                        <button class="btn btn-gradient btn-sm me-2 mb-2" id="copyEmail"><i class="bi bi-clipboard"></i> Copy Email</button>
+                        <a href="https://calendly.com/" target="_blank" rel="noopener" class="btn btn-gradient btn-sm meeting-link mb-2"><i class="bi bi-calendar-check"></i> Book a Meeting</a>
+                    </div>
+                </div>
+
+                <!-- Contact form -->
+                <div class="col-lg-7">
+                    <div class="box-card reveal">
+                        <h4 class="fw-bold mb-4">Send a Message</h4>
+
+                        <div id="formAlert" class="alert d-none" role="alert"></div>
+
+                        <form id="contactForm" novalidate>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label">Your Name</label>
+                                    <input type="text" class="form-control" id="name" placeholder="Enter your name">
+                                    <div class="invalid-feedback">Please enter your name.</div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">Your Email</label>
+                                    <input type="email" class="form-control" id="email" placeholder="you@example.com">
+                                    <div class="invalid-feedback">Please enter a valid email address.</div>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">Topic</label>
+                                <select class="form-select" id="subject">
+                                    <option value="">-- Select a topic --</option>
+                                    <option>TikTok Shop / E-Commerce</option>
+                                    <option>Cyber Security</option>
+                                    <option>Website Development</option>
+                                    <option>Social Media / Collaboration</option>
+                                    <option>Other</option>
+                                </select>
+                                <div class="invalid-feedback">Please select a topic.</div>
+                            </div>
+                            <div class="mb-1">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" rows="5" maxlength="500" placeholder="Write your message here"></textarea>
+                                <div class="invalid-feedback">Message should be at least 10 characters.</div>
+                            </div>
+                            <p class="char-count"><span id="charCount">0</span> / 500</p>
+                            <button type="submit" class="btn btn-gradient"><i class="bi bi-send-fill"></i> Send Message</button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Book a Meeting ===== -->
+    <section class="section pt-0">
+        <div class="container">
+            <div class="meeting-box reveal">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-7">
+                        <span class="feature-pill"><i class="bi bi-camera-video-fill"></i> Google Meet</span>
+                        <h2 class="fw-bold mt-2">Prefer to Talk? Book a Meeting</h2>
+                        <p class="mb-0">Pick a time that suits you and book a free 30-minute online meeting with me.
+                            You will get a Google Meet link by email after booking.</p>
+                    </div>
+                    <div class="col-lg-5">
+                        <ul class="meeting-steps">
+                            <li><span>1</span> Click "Book a Meeting"</li>
+                            <li><span>2</span> Choose a date and time</li>
+                            <li><span>3</span> Get the Google Meet link by email</li>
+                        </ul>
+                        <a href="https://calendly.com/" target="_blank" rel="noopener" class="btn btn-white meeting-link">
+                            <i class="bi bi-calendar-check"></i> Book a Meeting
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">Frequently Asked <span class="text-gradient">Questions</span></h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8 reveal">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    Are you available for freelance work?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">Yes, I am open to freelance projects related to TikTok Shop, e-commerce, websites and cyber security.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    What is your current project?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">I am currently handling the TikTok Shop of FlowerBurst, a multi-million dollar startup, in a two-person partnership.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Can you help me grow my social media?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">Yes. I run 3 channels with 45K+ followers each, so I can share what has worked for me.</div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    What is the best way to contact you?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">Email is the best way: mcsbali9@gmail.com. You can also call or message on 0332 270 0912, or book an online meeting using the Book a Meeting button above.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <h4>Furqan<span class="brand-dot">.</span></h4>
+                    <p>Student, cyber security enthusiast, TikTok Shop manager at FlowerBurst and content creator.
+                        Always open to new opportunities and collaborations.</p>
+                    <div class="footer-social">
+                        <a href="#" title="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" title="TikTok"><i class="bi bi-tiktok"></i></a>
+                        <a href="#" title="YouTube"><i class="bi bi-youtube"></i></a>
+                        <a href="#" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="bi bi-chevron-right"></i> Home</a></li>
+                        <li><a href="about.html"><i class="bi bi-chevron-right"></i> About</a></li>
+                        <li><a href="experience.html"><i class="bi bi-chevron-right"></i> Experience</a></li>
+                        <li><a href="achievements.html"><i class="bi bi-chevron-right"></i> Achievements</a></li>
+                        <li><a href="contact.html"><i class="bi bi-chevron-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-4">
+                    <h5>Contact</h5>
+                    <ul class="footer-links">
+                        <li><i class="bi bi-envelope-fill me-2"></i><a href="mailto:mcsbali9@gmail.com">mcsbali9@gmail.com</a></li>
+                        <li><i class="bi bi-telephone-fill me-2"></i><a href="tel:+923322700912">0332 270 0912</a></li>
+                        <li><i class="bi bi-geo-alt-fill me-2"></i>Pakistan</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                &copy; <span class="year"></span> Furqan Basit Mehdi. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTop" class="back-to-top" title="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+    <!-- Bootstrap JS (mobile menu + accordion) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
